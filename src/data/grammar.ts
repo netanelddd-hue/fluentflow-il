@@ -1,0 +1,158 @@
+import type { GrammarLesson } from '../types'
+
+export const grammarLessons: GrammarLesson[] = [
+  {
+    id: 'g1',
+    titleHe: 'חלקי דיבר',
+    titleEn: 'Parts of Speech',
+    cefr: 'Pre-A1',
+    minutes: 4,
+    explanationHe: 'כל מילה באנגלית שייכת לתפקיד: שם עצם, פועל, שם תואר או תואר הפועל. זיהוי התפקיד עוזר לבנות משפט תקין.',
+    examples: [
+      { en: 'The student reads quickly.', he: 'הסטודנט קורא במהירות.' },
+      { en: 'A quiet room helps focus.', he: 'חדר שקט עוזר להתרכז.' },
+    ],
+    drills: [
+      { id: 'g1d1', promptHe: 'מה התפקיד של המילה המסומנת?', stem: 'The teacher speaks clearly. → teacher', options: ['noun', 'verb', 'adjective', 'adverb'], answer: 'noun', feedbackHe: 'teacher הוא שם עצם: אדם או דבר.' },
+      { id: 'g1d2', promptHe: 'מה התפקיד של המילה?', stem: 'The teacher speaks clearly. → speaks', options: ['noun', 'verb', 'adjective', 'adverb'], answer: 'verb', feedbackHe: 'speaks הוא פועל: הפעולה במשפט.' },
+      { id: 'g1d3', promptHe: 'מה התפקיד של המילה?', stem: 'a quiet room → quiet', options: ['noun', 'verb', 'adjective', 'adverb'], answer: 'adjective', feedbackHe: 'quiet מתאר את room, ולכן זה שם תואר.' },
+      { id: 'g1d4', promptHe: 'מה התפקיד של המילה?', stem: 'speaks clearly → clearly', options: ['noun', 'verb', 'adjective', 'adverb'], answer: 'adverb', feedbackHe: 'clearly מתאר איך מדברים, ולכן זה תואר הפועל.' },
+      { id: 'g1d5', promptHe: 'השלימו משפט תקין.', stem: 'I ___ English every day.', options: ['study', 'student', 'studyingly', 'studiesly'], answer: 'study', feedbackHe: 'אחרי I צריך פועל: study.' },
+    ],
+  },
+  {
+    id: 'g2',
+    titleHe: 'תוויות ו־a / an / the',
+    titleEn: 'Noun Markers & Articles',
+    cefr: 'A1',
+    minutes: 4,
+    explanationHe: 'a בא לפני עיצור בצליל, an לפני תנועה בצליל, ו־the כשהדבר ידוע. בעברית אין תווית כזו, ולכן קל לשכוח אותה.',
+    examples: [
+      { en: 'I saw a dog. The dog was small.', he: 'ראיתי כלב. הכלב היה קטן.' },
+      { en: 'She is an engineer.', he: 'היא מהנדסת.' },
+    ],
+    drills: [
+      { id: 'g2d1', promptHe: 'בחרו תווית.', stem: 'I need ___ umbrella.', options: ['a', 'an', 'the', '—'], answer: 'an', feedbackHe: 'umbrella מתחיל בצליל תנועה, לכן an.', trap: 'article' },
+      { id: 'g2d2', promptHe: 'בחרו תווית.', stem: 'He is ___ student.', options: ['a', 'an', 'the', '—'], answer: 'a', feedbackHe: 'student מתחיל בעיצור, לכן a. בעברית אומרים "הוא סטודנט" בלי תווית.', trap: 'article' },
+      { id: 'g2d3', promptHe: 'בחרו תווית.', stem: 'Please close ___ door.', options: ['a', 'an', 'the', '—'], answer: 'the', feedbackHe: 'הדלת ידועה בהקשר, לכן the.', trap: 'article' },
+      { id: 'g2d4', promptHe: 'בחרו תווית.', stem: '___ sun is bright today.', options: ['A', 'An', 'The', '—'], answer: 'The', feedbackHe: 'יש שמש אחת ידועה, לכן The.', trap: 'article' },
+      { id: 'g2d5', promptHe: 'בחרו תווית.', stem: 'She wants ___ hour to finish.', options: ['a', 'an', 'the', '—'], answer: 'an', feedbackHe: 'hour מתחיל בצליל תנועה כי ה־h שקטה.', trap: 'article' },
+    ],
+  },
+  {
+    id: 'g3',
+    titleHe: 'כמתים: much / many / few / little',
+    titleEn: 'Quantifiers',
+    cefr: 'A2',
+    minutes: 4,
+    explanationHe: 'many ו־few לשמות עצם ספירים. much ו־little לשמות עצם לא ספירים. בעברית "הרבה" אחד מכסה את שני המקרים.',
+    examples: [
+      { en: 'How many books do you have?', he: 'כמה ספרים יש לך?' },
+      { en: 'There is little time left.', he: 'נשאר מעט זמן.' },
+    ],
+    drills: [
+      { id: 'g3d1', promptHe: 'בחרו כמת.', stem: 'How ___ water do you need?', options: ['many', 'much', 'few', 'a'], answer: 'much', feedbackHe: 'water לא ספיר, לכן much.' },
+      { id: 'g3d2', promptHe: 'בחרו כמת.', stem: 'There are ___ students in the lab.', options: ['much', 'many', 'little', 'a'], answer: 'many', feedbackHe: 'students ספיר ורבים, לכן many.' },
+      { id: 'g3d3', promptHe: 'בחרו כמת.', stem: 'I have ___ friends in this city.', options: ['little', 'much', 'few', 'a'], answer: 'few', feedbackHe: 'friends ספיר, מעט מהם: few.' },
+      { id: 'g3d4', promptHe: 'בחרו כמת.', stem: 'We have very ___ time before the exam.', options: ['few', 'many', 'little', 'a'], answer: 'little', feedbackHe: 'time לא ספיר, מעט ממנו: little.' },
+      { id: 'g3d5', promptHe: 'בחרו כמת.', stem: 'There is not ___ evidence yet.', options: ['many', 'few', 'much', 'a'], answer: 'much', feedbackHe: 'evidence לא ספיר, לכן much.' },
+    ],
+  },
+  {
+    id: 'g4',
+    titleHe: 'זמני ליבה',
+    titleEn: 'Core Verb Tenses',
+    cefr: 'A2',
+    minutes: 5,
+    explanationHe: 'Present Simple להרגלים, Present Continuous לפעולה עכשיו, Past Simple לעבר גמור, Present Perfect לקשר להווה.',
+    examples: [
+      { en: 'I study every night.', he: 'אני לומד כל ערב.' },
+      { en: 'I have finished the exercise.', he: 'סיימתי את התרגיל.' },
+    ],
+    drills: [
+      { id: 'g4d1', promptHe: 'בחרו זמן.', stem: 'She ___ coffee every morning.', options: ['drink', 'drinks', 'is drink', 'drank now'], answer: 'drinks', feedbackHe: 'הרגל בהווה עם she: drinks.', trap: 'tense' },
+      { id: 'g4d2', promptHe: 'בחרו זמן.', stem: 'Look! The bus ___.', options: ['come', 'comes', 'is coming', 'came'], answer: 'is coming', feedbackHe: 'פעולה שקורית עכשיו: is coming.', trap: 'tense' },
+      { id: 'g4d3', promptHe: 'בחרו זמן.', stem: 'Yesterday we ___ the museum.', options: ['visit', 'visits', 'visited', 'have visit'], answer: 'visited', feedbackHe: 'אתמול מסמן עבר גמור: visited.', trap: 'tense' },
+      { id: 'g4d4', promptHe: 'בחרו זמן.', stem: 'I ___ this book already.', options: ['readed', 'have read', 'am read', 'reads'], answer: 'have read', feedbackHe: 'already מתאים ל־Present Perfect: have read.', trap: 'tense' },
+      { id: 'g4d5', promptHe: 'בחרו זמן.', stem: 'They ___ in Haifa since 2020.', options: ['live', 'lived', 'have lived', 'are live'], answer: 'have lived', feedbackHe: 'since מחבר עבר להווה: have lived.', trap: 'tense' },
+    ],
+  },
+  {
+    id: 'g5',
+    titleHe: 'סביל',
+    titleEn: 'Passive Voice',
+    cefr: 'B1',
+    minutes: 4,
+    explanationHe: 'בסביל המוקד הוא על הפעולה או התוצאה: be + פועל בצורת V3. זה נפוץ בטקסטים אקדמיים.',
+    examples: [
+      { en: 'The experiment was repeated twice.', he: 'הניסוי חזר פעמיים.' },
+      { en: 'The results are shown in Table 2.', he: 'התוצאות מוצגות בטבלה 2.' },
+    ],
+    drills: [
+      { id: 'g5d1', promptHe: 'בחרו סביל.', stem: 'The letter ___ yesterday.', options: ['sent', 'was sent', 'is send', 'sending'], answer: 'was sent', feedbackHe: 'עבר סביל: was + V3.' },
+      { id: 'g5d2', promptHe: 'בחרו סביל.', stem: 'English ___ in many labs.', options: ['speaks', 'is spoken', 'spoken', 'is speak'], answer: 'is spoken', feedbackHe: 'הווה סביל: is + spoken.' },
+      { id: 'g5d3', promptHe: 'בחרו סביל.', stem: 'The bridge ___ next year.', options: ['will build', 'will be built', 'is build', 'built'], answer: 'will be built', feedbackHe: 'עתיד סביל: will be + V3.' },
+      { id: 'g5d4', promptHe: 'בחרו סביל.', stem: 'The data ___ carefully.', options: ['must analyze', 'must be analyzed', 'must analyzing', 'analyzes must'], answer: 'must be analyzed', feedbackHe: 'אחרי must בסביל: be + V3.' },
+      { id: 'g5d5', promptHe: 'בחרו סביל.', stem: 'These sensors ___ in the factory.', options: ['make', 'are made', 'are make', 'making'], answer: 'are made', feedbackHe: 'רבים בהווה סביל: are made.' },
+    ],
+  },
+  {
+    id: 'g6',
+    titleHe: 'משפטי תנאי',
+    titleEn: 'Conditionals',
+    cefr: 'B1',
+    minutes: 4,
+    explanationHe: 'תנאי 0 לעובדות, תנאי 1 לעתיד אפשרי, תנאי 2 למצב לא מציאותי בהווה.',
+    examples: [
+      { en: 'If you heat ice, it melts.', he: 'אם מחממים קרח, הוא נמס.' },
+      { en: 'If I had more time, I would review.', he: 'אם היה לי יותר זמן, הייתי חוזר.' },
+    ],
+    drills: [
+      { id: 'g6d1', promptHe: 'בחרו תנאי.', stem: 'If water reaches 100°C, it ___.', options: ['boils', 'will boiled', 'boiled', 'boiling'], answer: 'boils', feedbackHe: 'תנאי 0: עובדה מדעית בהווה פשוט.' },
+      { id: 'g6d2', promptHe: 'בחרו תנאי.', stem: 'If it rains, we ___ at home.', options: ['stay', 'stayed', 'will stay', 'would stayed'], answer: 'will stay', feedbackHe: 'תנאי 1: if + הווה, ואז will.' },
+      { id: 'g6d3', promptHe: 'בחרו תנאי.', stem: 'If I ___ more time, I would practice speaking.', options: ['have', 'had', 'will have', 'has'], answer: 'had', feedbackHe: 'תנאי 2: if + עבר, ואז would.' },
+      { id: 'g6d4', promptHe: 'בחרו תנאי.', stem: 'If she studies, she ___ the exam.', options: ['pass', 'passed', 'will pass', 'would passed'], answer: 'will pass', feedbackHe: 'תנאי 1 לעתיד אפשרי: will pass.' },
+      { id: 'g6d5', promptHe: 'בחרו תנאי.', stem: 'If I were you, I ___ the instructions.', options: ['read', 'will read', 'would read', 'reads'], answer: 'would read', feedbackHe: 'תנאי 2: would + פועל בסיס.' },
+    ],
+  },
+  {
+    id: 'g7',
+    titleHe: 'מילות יחס: in / on / at',
+    titleEn: 'Prepositions in / on / at',
+    cefr: 'A1',
+    minutes: 4,
+    explanationHe: 'at לנקודה או שעה, on ליום או משטח, in לחודש, שנה, עיר או חלל סגור. בעברית לרוב "ב־" אחד, ולכן זו מלכודת קלאסית.',
+    examples: [
+      { en: 'The class starts at 9:00 on Monday.', he: 'השיעור מתחיל ב־9:00 ביום שני.' },
+      { en: 'I live in Haifa.', he: 'אני גר בחיפה.' },
+    ],
+    drills: [
+      { id: 'g7d1', promptHe: 'בחרו מילת יחס.', stem: 'The exam is ___ 8:30.', options: ['in', 'on', 'at', 'to'], answer: 'at', feedbackHe: 'שעה מדויקת: at.', trap: 'preposition' },
+      { id: 'g7d2', promptHe: 'בחרו מילת יחס.', stem: 'I was born ___ 2004.', options: ['in', 'on', 'at', 'to'], answer: 'in', feedbackHe: 'שנה: in.', trap: 'preposition' },
+      { id: 'g7d3', promptHe: 'בחרו מילת יחס.', stem: 'The keys are ___ the table.', options: ['in', 'on', 'at', 'to'], answer: 'on', feedbackHe: 'על משטח: on. בעברית "על השולחן".', trap: 'preposition' },
+      { id: 'g7d4', promptHe: 'בחרו מילת יחס.', stem: 'She lives ___ Tel Aviv.', options: ['in', 'on', 'at', 'to'], answer: 'in', feedbackHe: 'עיר: in.', trap: 'preposition' },
+      { id: 'g7d5', promptHe: 'בחרו מילת יחס.', stem: 'See you ___ Friday.', options: ['in', 'on', 'at', 'to'], answer: 'on', feedbackHe: 'יום בשבוע: on.', trap: 'preposition' },
+    ],
+  },
+  {
+    id: 'g8',
+    titleHe: 'מקשרים אקדמיים',
+    titleEn: 'Academic Connectors',
+    cefr: 'B1',
+    minutes: 4,
+    explanationHe: 'however מציג ניגוד בין משפטים, although ו־despite מוסיפים ויתור, therefore מציג תוצאה. שימוש מדויק משפר קריאה וכתיבה למבחן.',
+    examples: [
+      { en: 'The sample was small. However, the trend was clear.', he: 'המדגם היה קטן. עם זאת, המגמה הייתה ברורה.' },
+      { en: 'Despite the noise, she finished the task.', he: 'למרות הרעש, היא סיימה את המשימה.' },
+    ],
+    drills: [
+      { id: 'g8d1', promptHe: 'בחרו מקשר.', stem: 'The method is cheap. ___, it is slow.', options: ['Therefore', 'However', 'Because', 'Despite'], answer: 'However', feedbackHe: 'יש ניגוד בין שני משפטים: However.' },
+      { id: 'g8d2', promptHe: 'בחרו מקשר.', stem: '___ the delay, the lecture started on time.', options: ['Although', 'Despite', 'However', 'Therefore'], answer: 'Despite', feedbackHe: 'Despite בא לפני שם עצם: the delay.' },
+      { id: 'g8d3', promptHe: 'בחרו מקשר.', stem: '___ the sample was small, the result was useful.', options: ['Despite', 'Although', 'Therefore', 'However'], answer: 'Although', feedbackHe: 'Although בא לפני משפט מלא.' },
+      { id: 'g8d4', promptHe: 'בחרו מקשר.', stem: 'The road was closed. ___, we took the train.', options: ['However', 'Although', 'Therefore', 'Despite'], answer: 'Therefore', feedbackHe: 'המשפט השני הוא תוצאה: Therefore.' },
+      { id: 'g8d5', promptHe: 'בחרו מקשר.', stem: 'The battery was low. ___, the phone still worked.', options: ['Therefore', 'However', 'Because', 'So that'], answer: 'However', feedbackHe: 'יש ניגוד מפתיע בין שני משפטים: However.' },
+    ],
+  },
+]
+
+export const grammarById = Object.fromEntries(grammarLessons.map((lesson) => [lesson.id, lesson]))
